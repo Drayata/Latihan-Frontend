@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Web Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        dark: '#0f172a',
+                        darker: '#020617',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-darker text-gray-300 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-white tracking-tighter">DEV<span class="text-primary">.ID</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Home</a>
+                        <a href="#about" class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Tentang</a>
+                        <a href="#services" class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition">Layanan</a>
+                        <a href="#contact" class="bg-primary hover:bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-medium transition shadow-lg shadow-blue-500/30">Hubungi Saya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 lg:pt-48 lg:pb-32 relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 w-full -translate-x-1/2 h-full z-0 pointer-events-none opacity-20">
+            <div class="absolute top-20 left-1/4 w-72 h-72 bg-primary rounded-full blur-[128px]"></div>
+            <div class="absolute bottom-20 right-1/4 w-96 h-96 bg-purple-600 rounded-full blur-[128px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-block px-4 py-1.5 mb-6 rounded-full border border-gray-700 bg-gray-900/50 backdrop-blur-sm">
+                <span class="text-sm font-medium text-primary">Open for Projects & Collaboration</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight leading-tight">
+                Membangun Solusi Digital <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-500">Berbasis Teknologi</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-400 mb-10">
+                Mahasiswa IT & Full Stack Developer. Spesialisasi dalam Python, Database Management, dan Pengembangan Website Modern yang cepat dan aman.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-primary text-white font-semibold rounded-lg hover:bg-blue-600 transition shadow-lg shadow-blue-500/25">
+                    Mulai Proyek
+                </a>
+                <a href="#portfolio" class="px-8 py-4 bg-gray-800 text-white font-semibold rounded-lg hover:bg-gray-700 transition border border-gray-700">
+                    Lihat Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="py-10 border-y border-gray-800 bg-dark/50">
+        <div class="max-w-7xl mx-auto px-4 flex justify-center gap-8 md:gap-16 flex-wrap text-gray-500 text-2xl">
+            <i class="fab fa-python hover:text-white transition cursor-pointer" title="Python"></i>
+            <i class="fas fa-database hover:text-white transition cursor-pointer" title="MySQL / MariaDB"></i>
+            <i class="fab fa-wordpress hover:text-white transition cursor-pointer" title="WordPress"></i>
+            <i class="fas fa-flask hover:text-white transition cursor-pointer" title="Flask"></i>
+            <i class="fab fa-html5 hover:text-white transition cursor-pointer" title="HTML5"></i>
+            <i class="fas fa-network-wired hover:text-white transition cursor-pointer" title="Networking"></i>
+        </div>
+    </div>
+
+    <section id="services" class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Layanan Unggulan</h2>
+                <p class="text-gray-400">Solusi teknis yang disesuaikan dengan kebutuhan bisnis dan personal branding Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-gray-900 border border-gray-800 hover:border-primary/50 transition duration-300 group">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition">
+                        <i class="fab fa-wordpress text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">WordPress & Landing Page</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Pembuatan website responsif untuk bisnis, blog, atau personal branding. Optimasi SEO dasar dan desain yang user-friendly.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gray-900 border border-gray-800 hover:border-primary/50 transition duration-300 group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition">
+                        <i class="fas fa-code text-2xl text-purple-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Backend Development</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Pengembangan logika server menggunakan <strong>Python (Flask)</strong>. Membangun API yang efisien dan skalabel.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gray-900 border border-gray-800 hover:border-primary/50 transition duration-300 group">
+                    <div class="w-14 h-14 bg-green-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition">
+                        <i class="fas fa-database text-2xl text-green-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Database Management</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Perancangan dan pengelolaan database menggunakan <strong>MySQL/MariaDB</strong>. Memastikan integritas dan keamanan data.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <div class="bg-gradient-to-br from-gray-900 to-gray-800 p-10 md:p-16 rounded-3xl border border-gray-700 shadow-2xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Siap Mewujudkan Ide Anda?</h2>
+                <p class="text-gray-400 mb-8 text-lg">
+                    Mari diskusikan proyek website atau kebutuhan sistem Anda. Konsultasi gratis untuk mahasiswa dan UMKM.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="mailto:emailanda@example.com" class="flex items-center justify-center gap-2 px-8 py-4 bg-white text-dark font-bold rounded-lg hover:bg-gray-200 transition">
+                        <i class="fas fa-envelope"></i> Kirim Email
+                    </a>
+                    <a href="#" class="flex items-center justify-center gap-2 px-8 py-4 bg-transparent border border-gray-600 text-white font-semibold rounded-lg hover:bg-gray-800 transition">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Developed with <i class="fas fa-heart text-red-500"></i> & Python.</p>
+    </footer>
+
+</body>
+</html>

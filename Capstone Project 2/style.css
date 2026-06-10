@@ -1,0 +1,15 @@
+#hero-section {
+    background: #EFECE3;
+}
+
+#features-section {
+    background: #8FABD4;
+}
+
+a {
+    font-style: normal;
+    color: none;
+    border: none;
+    text-decoration: none;
+    outline: none;
+}
